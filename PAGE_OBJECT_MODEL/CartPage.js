@@ -5,7 +5,7 @@ class CartPage {
         this.filteredCartItem = page.locator("h3:has-text('ZARA COAT 3')");
         this.checkOutButton = page.getByRole('button', {name: 'Checkout'});
     }
-
+    //visibility
     async cartItemToBeVisible(){
         await this.cartItems.first().waitFor();
         const bool = await this.filteredCartItem.isVisible();
