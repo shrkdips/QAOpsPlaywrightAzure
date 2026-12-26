@@ -16,4 +16,5 @@ class CartPage {
         await this.checkOutButton.click();
     }
 }
+//export
 module.exports = {CartPage};
