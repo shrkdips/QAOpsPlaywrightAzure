@@ -1,0 +1,19 @@
+class CartPage {
+    constructor(page){
+        this.page = page;
+        this. cartItems = page.locator("div li");
+        this.filteredCartItem = page.locator("h3:has-text('ZARA COAT 3')");
+        this.checkOutButton = page.getByRole('button', {name: 'Checkout'});
+    }
+
+    async cartItemToBeVisible(){
+        await this.cartItems.first().waitFor();
+        const bool = await this.filteredCartItem.isVisible();
+        return bool;
+    }
+
+    async clickOnCheckoutButton(){
+        await this.checkOutButton.click();
+    }
+}
+module.exports = {CartPage};

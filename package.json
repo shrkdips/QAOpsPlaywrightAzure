@@ -1,0 +1,30 @@
+{
+  "name": "playwright_automation_udemy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "regression": "npx playwright test",
+    "webTests": "npx playwright test --grep @Web",
+    "APITests": "npx playwright test --grep @API",
+    "chromeTestFromUpdatedConfig": "npx playwright test tests/Client_EndToEndFlow_PO.spec.js --project=chrome --headed --config=playwright.updated.config.js",
+    "cucumberRegression": "npx cucumber-js features/ecommerce.feature --retry=1 --parallel 2  --exit --format html:cucumber-report.html",
+    "azureStep1": "$env:PLAYWRIGHT_SERVICE_URL=\"wss://eastus.api.playwright.microsoft.com/playwrightworkspaces/3e7467d1-faf8-48db-afd5-eb08ca319b6e/browsers\"",
+    "playwrightAzureWorkspace": "npx playwright test --config=playwright.service.config.js --workers=4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@azure/identity": "^4.14.1",
+    "@azure/playwright": "^1.1.6",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "exceljs": "^4.4.0"
+  }
+}
