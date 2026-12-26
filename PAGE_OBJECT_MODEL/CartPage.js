@@ -11,7 +11,7 @@ class CartPage {
         const bool = await this.filteredCartItem.isVisible();
         return bool;
     }
-
+    //click action
     async clickOnCheckoutButton(){
         await this.checkOutButton.click();
     }
